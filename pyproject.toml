@@ -1,0 +1,5 @@
+[project]
+name = "neuraldesk-rag"
+version = "0.1.0"
+description = "AI RAG platform for enterprise knowledge retrieval"
+requires-python = ">=3.8"
