@@ -1,0 +1,8 @@
+"""Ingest documents into the RAG index."""
+from __future__ import annotations
+
+from ..rag.chunking import chunk_text
+
+
+def ingest_document(doc_id: str, text: str) -> list[str]:
+    return chunk_text(text)
