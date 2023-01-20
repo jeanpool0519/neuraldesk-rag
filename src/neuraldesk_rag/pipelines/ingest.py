@@ -6,3 +6,5 @@ from ..rag.chunking import chunk_text
 
 def ingest_document(doc_id: str, text: str) -> list[str]:
     return chunk_text(text)
+
+# tuning: default chunk profile v5
