@@ -11,3 +11,7 @@ def health():
 @app.post("/v1/query")
 def query(payload: dict):
     return {"answer": "", "citations": [], "query": payload.get("q", "")}
+
+@app.post("/v1/query")
+def query(payload: dict):
+    return {"answer": "", "citations": [], "query": payload.get("q", "")}
