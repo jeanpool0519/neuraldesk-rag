@@ -41,3 +41,6 @@ def passes(answer: str, context: str, threshold: float = 0.2) -> bool:
 
 def passes(answer: str, context: str, threshold: float = 0.2) -> bool:
     return token_overlap(answer, context) >= threshold
+
+def passes(answer: str, context: str, threshold: float = 0.2) -> bool:
+    return token_overlap(answer, context) >= threshold
