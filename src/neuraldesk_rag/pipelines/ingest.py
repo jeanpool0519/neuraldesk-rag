@@ -164,3 +164,5 @@ def ingest_document(doc_id: str, text: str) -> list[str]:
 # tuning: default chunk profile v3
 
 # tuning: default chunk profile v8
+
+# tuning: default chunk profile v4
